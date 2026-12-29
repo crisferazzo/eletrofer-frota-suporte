@@ -319,7 +319,7 @@
       <p data-c="1">Lança os gastos. <b>Não precisa de aprovação.</b></p>
       <p data-c="1">De volta à base, <b>conclui</b> com o km.</p>
       <p data-c="1" class="w">⏳ <b>Só esperar.</b></p>
-      <p data-c="0">O administrador confere e toca em <b>Fechar acerto</b>.</p>
+      <p data-c="0">O administrador confere, toca em <b>Fechar acerto</b> e em <b>Fechar e enviar ao motorista</b>.</p>
       <p data-c="1">Confere e toca em <b>Confirmar</b>.</p>
       <p data-c="1" class="w">⏳ Se recebe, <b>só esperar</b>. Se devolve, entrega o dinheiro.</p>
       <p data-c="0">O administrador paga e toca em <b>Marcar pago</b>. Se o motorista é que deve, toca em <b>Ele devolveu</b>.</p>
@@ -388,7 +388,7 @@
       <tr><td>Corrigir um gasto antigo ou um abastecimento do depósito</td><td>Administrador.</td></tr>
       <tr><td>Corrigir horas de máquina</td><td>Administrador ou atendimento.</td></tr>
       <tr><td>Criar viagem ou obra</td><td>Atendimento ou administrador.</td></tr>
-      <tr><td>Trocar ou cancelar viagem que o motorista já começou</td><td>Se der recusa, administrador.</td></tr>
+      <tr><td>Trocar ou cancelar viagem que o motorista já começou</td><td>Atendimento ou administrador. Se aparecer "O motorista já iniciou esta viagem", feche, abra a viagem de novo e confira.</td></tr>
       <tr><td>Cadastrar pessoa e e-mail</td><td>Administrador ou atendimento.</td></tr>
       <tr><td>Trocar o e-mail de quem já entra no app</td><td>Só o administrador.</td></tr>
       <tr><td>Fechar, pagar ou reabrir acerto</td><td>Só o administrador.</td></tr>
@@ -435,7 +435,7 @@
   <section class="bloco" id="a-obra">
     <h2>Criar uma obra (hora-máquina)</h2>
     <ol class="passos"><li>Toque em <b class="k">Novo</b> e escolha <b>Hora-máquina</b>.</li><li>Cliente, com <b>CPF ou CNPJ</b> (obrigatório) e telefone.</li><li>Nome da obra, local e data de início.</li><li>Máquina, operador, valor da hora, mínimo de horas e transporte. Marque se o cliente fornece o diesel.</li><li>Toque em <b class="k">Criar obra</b>.</li></ol>
-    <div class="aviso info">Só aparecem máquinas com cadastro completo. A obra passa a "Em obra" sozinha quando o operador começa o primeiro dia.</div>
+    <div class="aviso info">Só aparecem máquinas com cadastro completo. A obra passa a "Em obra" sozinha quando o operador começa o primeiro dia. Faltou um dia ou há hora errada? Você também pode usar <b class="k">Incluir dia</b> ou tocar no dia (<a href="#d-dia">veja como</a>).</div>
   </section>
   <section class="bloco" id="a-listas">
     <div class="duo"><div>
@@ -474,7 +474,7 @@
 <div class="pagina" id="admin">
   <h1><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M12 2C12.93 2 13.4 2 13.77 2.15C14.26 2.36 14.65 2.74 14.85 3.23C14.94 3.46 14.98 3.72 14.99 4.1C15.01 4.66 15.3 5.17 15.78 5.45C16.26 5.73 16.86 5.72 17.35 5.46C17.68 5.28 17.93 5.18 18.17 5.15C18.69 5.08 19.23 5.22 19.65 5.55C19.96 5.79 20.19 6.19 20.66 7C21.13 7.81 21.36 8.21 21.41 8.6C21.48 9.13 21.34 9.66 21.02 10.08C20.87 10.28 20.66 10.44 20.34 10.64C19.87 10.94 19.56 11.44 19.56 12C19.56 12.56 19.87 13.06 20.34 13.36C20.66 13.56 20.87 13.72 21.02 13.92C21.34 14.34 21.48 14.87 21.41 15.39C21.36 15.79 21.13 16.19 20.66 17C20.19 17.81 19.96 18.21 19.65 18.45C19.23 18.78 18.69 18.92 18.17 18.85C17.93 18.82 17.68 18.72 17.35 18.54C16.85 18.28 16.26 18.27 15.78 18.55C15.3 18.83 15.01 19.34 14.99 19.9C14.98 20.28 14.94 20.54 14.85 20.77C14.65 21.26 14.26 21.64 13.77 21.85C13.4 22 12.93 22 12 22C11.07 22 10.6 22 10.24 21.85C9.75 21.64 9.36 21.26 9.15 20.77C9.06 20.54 9.02 20.28 9.01 19.9C8.99 19.34 8.7 18.83 8.22 18.55C7.74 18.27 7.15 18.28 6.65 18.54C6.32 18.72 6.07 18.82 5.83 18.85C5.31 18.92 4.78 18.78 4.35 18.45C4.04 18.21 3.81 17.81 3.34 17C2.87 16.19 2.64 15.79 2.59 15.39C2.52 14.87 2.66 14.34 2.99 13.92C3.13 13.72 3.34 13.56 3.66 13.36C4.13 13.06 4.44 12.56 4.44 12C4.44 11.44 4.13 10.94 3.66 10.64C3.34 10.44 3.13 10.28 2.99 10.08C2.66 9.66 2.52 9.13 2.59 8.6C2.64 8.21 2.87 7.81 3.34 7C3.81 6.19 4.04 5.79 4.35 5.55C4.78 5.22 5.31 5.08 5.83 5.15C6.07 5.18 6.32 5.28 6.65 5.46C7.15 5.72 7.74 5.73 8.22 5.45C8.7 5.17 8.99 4.66 9.01 4.1C9.02 3.72 9.06 3.46 9.15 3.23C9.36 2.74 9.75 2.36 10.24 2.15C10.6 2 11.07 2 12 2Z"/></svg>Administrador</h1>
   <p class="lead">Você vê tudo, confere o dinheiro e é quem <b>fecha, paga e corrige</b>.</p>
-  <div class="aviso nao"><b class="t">A equipe fica esperando por você</b>Fechar o acerto, marcar como pago, responder quem não concordou e corrigir gastos antigos e horas: só o administrador faz.</div>
+  <div class="aviso nao"><b class="t">A equipe fica esperando por você</b>Fechar o acerto, marcar como pago, responder quem não concordou e corrigir gastos antigos: só o administrador faz.</div>
   <p>No celular há as abas <b class="k">Painel</b>, <b class="k">Serviços</b>, <b class="k">Dinheiro</b>, <b class="k">Simular</b> e <b class="k">Mais</b>. Em "Mais" ficam a frota, as pessoas, os <b class="k">Ajustes</b> e a <b class="k">Auditoria</b>.</p>
   <section class="bloco" id="d-pc">
     <h2>Todas as telas no computador</h2>
@@ -528,7 +528,9 @@
       <h2>Fretes e acerto do motorista</h2>
       <p>Para criar um frete, veja <a href="#a-viagem">o passo a passo</a>. Abrindo um frete você tem: custos, rota, <b class="k">Editar</b>, <b class="k">Repetir viagem</b>, "Motorista vê o valor" e os <b>adiantamentos</b> (valor, data e forma).</p>
       <h3>Acerto</h3>
-      <ol class="passos"><li>Com a viagem <b>concluída</b>, confira os gastos e toque em <b class="k">Fechar acerto</b>.</li><li>Espere o motorista responder.</li><li>Toque em <b class="k">Marcar pago</b> (ou <b class="k">Ele devolveu</b>), informe data e forma e toque em <b class="k">Registrar</b>.</li></ol>
+      <ol class="passos"><li>Com a viagem <b>concluída</b>, confira os gastos e toque em <b class="k">Fechar acerto</b>.</li><li>Na janela que abre, confira o valor e toque em <b class="k">Fechar e enviar ao motorista</b>. Sem este toque, o motorista não recebe.</li><li>Espere o motorista responder.</li><li>Toque em <b class="k">Marcar pago</b> (ou <b class="k">Ele devolveu</b>), informe data e forma e toque em <b class="k">Registrar</b>.</li></ol>
+      <h3>Comissão de cada frete</h3>
+      <p>No formulário do frete, o campo "Comissão do motorista (%)" vale só para aquele frete. Vazio, vale a do cadastro da pessoa. Só o administrador vê a porcentagem; o motorista vê o valor final do acerto.</p>
       <p><b class="k">Reabrir</b> corrige um acerto ainda não pago. <b class="k">Desfazer pagamento</b> corrige um pagamento marcado por engano.</p>
       <p><a href="#j-viagem">▶ Ver o fluxo completo.</a></p>
     </div><div data-cena="adm_fretes" data-titulo="Lista de fretes"></div></div>
@@ -574,7 +576,7 @@
   <section class="bloco" id="d-caminhao">
     <div class="duo"><div>
       <h2>Cadastrar um caminhão</h2>
-      <ol class="passos"><li><b class="k">Mais</b> → <b class="k">Caminhões</b> → <b class="k">Novo</b>.</li><li><b>1. Caminhão:</b> placa, modelo, quem costuma dirigir, média, ano, eixos, km atual e litros no tanque. Toque em <b class="k">Continuar</b>.</li><li><b>2. Custos:</b> IPVA, seguro, outros fixos, reserva de mecânica, pneus e financiamento.</li><li><b>3. Detalhes:</b> aparência e vencimentos.</li><li>Toque em <b class="k">Salvar</b>.</li></ol>
+      <ol class="passos"><li><b class="k">Mais</b> → <b class="k">Caminhões</b> → <b class="k">Novo</b>.</li><li><b>1. Caminhão:</b> placa, modelo, quem costuma dirigir, média, ano, eixos, km atual e litros no tanque. Toque em <b class="k">Continuar</b>.</li><li><b>2. Custos:</b> IPVA, seguro, outros fixos, reserva de mecânica, pneus e financiamento.</li><li><b>3. Detalhes:</b> cor, carroceria e cabine; vencimentos (licenciamento, seguro, IPVA, tacógrafo); revisão; medidas para a rota.</li><li>Toque em <b class="k">Salvar</b>.</li></ol>
       <p>Sem tempo agora? <b class="k">Salvar sem preencher o resto</b> guarda o que já foi escrito.</p>
     </div><div data-cena="caminhao" data-titulo="Cadastrar caminhão"></div></div>
   </section>
@@ -599,7 +601,7 @@
   <section class="bloco" id="d-discordo">
     <div class="duo"><div>
       <h2>Quando o motorista não concorda</h2>
-<ol class="passos"><li>Abra a viagem. Aparece "O motorista não concordou" com o motivo.</li><li>Toque em <b class="k">Reabrir</b> e confirme.</li><li>Corrija o gasto, frete ou adiantamento que estiver errado.</li><li>Toque em <b class="k">Fechar acerto</b> de novo e avise o motorista para conferir.</li></ol>
+<ol class="passos"><li>Abra a viagem. Aparece "O motorista não concordou" com o motivo.</li><li>Toque em <b class="k">Reabrir</b> e confirme.</li><li>Corrija o gasto, frete ou adiantamento que estiver errado.</li><li>Toque em <b class="k">Fechar acerto</b> e em <b class="k">Fechar e enviar ao motorista</b>.</li></ol>
     </div><div data-cena="adm_fretes" data-titulo="Onde achar a viagem"></div></div>
   </section>
   <section class="bloco" id="d-receber">
@@ -655,7 +657,7 @@
     <div class="duo"><div>
       <h2>Simular hora-máquina</h2>
       <ol class="passos"><li>Toque em <b class="k">Simular</b> e em <b>Hora-máquina</b>.</li><li>Escolha a máquina e o operador; preencha valor da hora, horas, dias e transporte.</li><li>Veja a sobra e a hora mínima.</li></ol>
-      <p>As propostas montadas ficam guardadas em "Propostas em aberto", em Fretes e Obras.</p>
+      <p>As propostas montadas ficam guardadas em "Propostas em aberto", na tela Fretes.</p>
     </div><div data-cena="simular_obra" data-titulo="Simular máquina"></div></div>
   </section>
   <section class="bloco" id="d-ajustes">
@@ -684,9 +686,9 @@
   <h1><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 16H3zM12 10v4M12 17.200v.300"/></svg>Não esqueça!</h1>
   <section class="bloco" id="n-operador">
     <h2>Operador</h2>
-    <div class="aviso nao"><b class="t">✍️ Assinatura do cliente + 🤳 selfie de quem assinou</b>Na hora de encerrar o dia, antes de o cliente ir embora. É a prova de que as horas foram feitas.</div>
-    <div class="aviso nao"><b class="t">🕐 Começar o dia e Encerrar o dia</b>Todo dia, na hora certa. Dia aberto esquecido bagunça as horas.</div>
-    <div class="aviso nao"><b class="t">🔢 Horímetro certo</b>Olhe na máquina. Não escreva de cabeça.</div>
+    <div class="aviso nao"><b class="t"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Assinatura do cliente + <svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8h4l2-3h6l2 3h4v11H3zM12 10a3.500 3.500 0 100 7 3.500 3.500 0 000-7z"/></svg>selfie de quem assinou</b>Na hora de encerrar o dia, antes de o cliente ir embora. É a prova de que as horas foram feitas.</div>
+    <div class="aviso nao"><b class="t"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 100 18 9 9 0 000-18zM12 7v5l3.500 2"/></svg>Começar o dia e Encerrar o dia</b>Todo dia, na hora certa. Dia aberto esquecido bagunça as horas.</div>
+    <div class="aviso nao"><b class="t"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16.500h9a2.250 2.250 0 0 1 0 4.500H5a2.250 2.250 0 0 1 0-4.500zM4.500 16.500V12h4V7.500h4.500l1.500 5v4M13.600 10L17.500 4l3.500 6.500M21 10.500l-3.500 1.200a2.600 2.600 0 0 0 4 2.300z"/></svg>Horímetro certo</b>Olhe na máquina. Não escreva de cabeça.</div>
   </section>
   <section class="bloco" id="n-bomba">
     <h2>Depósito de diesel (motorista e operador)</h2>
@@ -694,16 +696,17 @@
   </section>
   <section class="bloco" id="n-motorista">
     <h2>Motorista</h2>
-    <div class="aviso nao"><b class="t">▶️ Iniciar na saída, com o km</b></div>
-    <div class="aviso nao"><b class="t">🏁 Concluir na base, com o km</b>Sem concluir, não tem acerto.</div>
-    <div class="aviso nao"><b class="t">⛽ Lançar cada gasto na hora</b>Gasto não lançado não volta para o seu bolso.</div>
-    <div class="aviso nao"><b class="t">👛 Marcar certo quem pagou</b></div>
-    <div class="aviso nao"><b class="t">✅ Responder o acerto</b>Confirme ou diga o que está errado.</div>
+    <div class="aviso nao"><b class="t"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18a2 2 0 1 0 4 0a2 2 0 1 0 -4 0M5 18a2 2 0 1 0 4 0a2 2 0 1 0 -4 0M11 17h4M13.5 7h.943c1.31 0 1.97 0 2.52.315c.556.31.926.89 1.67 2.06c.52.81 1.06 1.41 1.83 1.93c.772.53 1.14.79 1.34 1.2c.195.4.195.87.195 1.81c0 1.24 0 1.86-.349 2.26l-.46.05c-.367.38-.946.38-2.1.375H19m13 7l.994 2.49c.487 1.22.73 1.83 1.24 2.17c.508.34 1.16.344 2.48.344H21M4.87 17c-1.35 0-2.03 0-2.45-.44C2 16.12 2 15.41 2 14V7c0-1.41 0-2.12.42-2.56S3.52 4 4.87 4h5.26c1.35 0 2.03 0 2.45.44C13 4.88 13 5.58 13 7v10H8.7"/></svg>Iniciar na saída, com o km</b></div>
+    <div class="aviso nao"><b class="t"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 19H7.5C5.57 19 4 17.43 4 15.5C4 13.57 5.57 12 7.5 12H16.5C18.43 12 20 10.43 20 8.5C20 6.57 18.43 5 16.5 5H8M18 21L20 19L18 17M4 5a2 2 0 1 0 4 0a2 2 0 1 0 -4 0"/></svg>Concluir na base, com o km</b>Sem concluir, não tem acerto.</div>
+    <div class="aviso nao"><b class="t"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M16 22V8C16 5.17 16 3.76 15.12 2.88C14.24 2 12.83 2 10 2H9C6.17 2 4.76 2 3.88 2.88C3 3.76 3 5.17 3 8V22M8 6H11C11.94 6 12.41 6 12.71 6.29C13 6.59 13 7.06 13 8C13 8.94 13 9.41 12.71 9.71C12.41 10 11.94 10 11 10H8C7.06 10 6.59 10 6.29 9.71C6 9.41 6 8.94 6 8C6 7.06 6 6.59 6.29 6.29C6.59 6 7.06 6 8 6ZM7 17H12M17 22H2M19.5 4L20.73 4.99C20.87 5.1 20.94 5.15 21 5.21C21.59 5.74 21.95 6.48 22 7.27C22 7.36 22 7.45 22 7.62V18.5C22 19.33 21.33 20 20.5 20C19.67 20 19 19.33 19 18.5V18.43C19 17.64 18.36 17 17.57 17H16M22 8H20.5C19.67 8 19 8.67 19 9.5V11.92C19 12.56 19.41 13.14 20.03 13.34L22 14"/></svg>Lançar cada gasto na hora</b>Gasto não lançado não volta para o seu bolso.</div>
+    <div class="aviso nao"><b class="t"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2.22q-.97-.198-2-.2c-5.52 0-10 4.47-10 9.99S6.48 22 12 22s10-4.47 10-9.99q-.002-1.03-.2-2M12 9.01c-1.1 0-2 .671-2 1.5c0 .827.89 1.5 2 1.5s2 .67 2 1.5s-.895 1.5-2 1.5m0-5.99c.87 0 1.61.417 1.89 1m-1.89-1v-.999m0 6.99c-.87 0-1.61-.417-1.89-1m1.89 1v.999M22 2L17.82 6.17m-.824-3.65l.118 3.09c0 .728.43 1.18 1.23 1.24l3.12.147"/></svg>Marcar certo quem pagou</b></div>
+    <div class="aviso nao"><b class="t"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Responder o acerto</b>Confirme ou diga o que está errado.</div>
   </section>
   <section class="bloco" id="n-todos">
     <h2>Todos</h2>
+    <p>O aplicativo lembra você: "Gastou algo hoje? Lance agora" (viagem sem gasto no dia) e "Encerre o dia da máquina". <b>O aviso não registra nada sozinho:</b> você ainda precisa lançar ou encerrar.</p>
     <div class="aviso nao"><b class="t">Depois de ficar sem sinal</b>Abra o aplicativo com internet. Se aparecer <b>"Não enviados"</b>, toque em <b class="k">Tentar de novo</b>.</div>
-    <div class="aviso nao"><b class="t">🟧 Faixa de demonstração desligada</b>Com ela ligada, nada vale.</div>
+    <div class="aviso nao"><b class="t">Faixa de demonstração desligada</b>Com ela ligada, nada vale.</div>
   </section>
 </div>
 
