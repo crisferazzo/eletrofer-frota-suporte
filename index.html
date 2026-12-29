@@ -43,7 +43,7 @@
     <li><b>▶ Tocar</b> passa os passos sozinho. <b>◀ Voltar</b> e <b>Avançar ▶</b> passam um de cada vez.</li>
     <li><b>🔊 Ouvir</b> lê o passo em voz alta.</li>
   </ul>
-  <p>Este material segue a versão do aplicativo que estava no ar em <b>29/12/2026</b>. O aplicativo se atualiza sozinho: se um botão estiver um pouco diferente, procure o nome parecido.</p>
+  <p>Este material segue a versão do aplicativo que estava no ar em <b>29/12/2026</b>, já com forma de pagamento, nota fiscal e alerta do que pagar. O aplicativo se atualiza sozinho: se um botão estiver um pouco diferente, procure o nome parecido.</p>
   <p>As fotos são do aplicativo no modo de demonstração: nomes, placas e valores são <b>inventados</b>.</p>
 </div>
 
@@ -138,8 +138,9 @@
     <div class="duo"><div>
       <h2>2. Lançar um abastecimento no posto</h2>
       <p>Lance <b>no posto</b>, com a nota na mão.</p>
-      <ol class="passos"><li>Toque em <b class="k">Lançar gasto</b>.</li><li>Toque em <b class="k">Abastecer em posto</b> (se a empresa não tem depósito, o botão se chama <b class="k">Abastecimento</b>).</li><li>Escreva o valor pago, os litros e o km do painel.</li><li>Encheu o tanque? Deixe ligado <b class="k">Completei o tanque</b>. Se não encheu, desligue.</li><li>Escolha o posto.</li><li>Em "Quem pagou", escolha <b class="k">Eu paguei</b> ou <b class="k">A empresa</b>.</li><li>Fotografe o comprovante.</li><li>Toque em <b class="k">Lançar gasto</b>.</li></ol>
+      <ol class="passos"><li>Toque em <b class="k">Lançar gasto</b>.</li><li>Toque em <b class="k">Abastecer em posto</b> (se a empresa não tem depósito, o botão se chama <b class="k">Abastecimento</b>).</li><li>Escreva o valor pago, os litros e o km do painel.</li><li>Encheu o tanque? Deixe ligado <b class="k">Completei o tanque</b>. Se não encheu, desligue.</li><li>Escolha o posto.</li><li>Em "Quem pagou", escolha <b class="k">Eu paguei</b> ou <b class="k">A empresa</b>.</li><li>Em "Forma de pagamento", diga como foi pago.</li><li>Fotografe o comprovante.</li><li>Toque em <b class="k">Lançar gasto</b>.</li></ol>
       <div class="aviso nao"><b class="t"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 16H3zM12 10v4M12 17.200v.300"/></svg>Quem pagou?</b><b>Eu paguei</b> = seu dinheiro ou o adiantamento que você recebeu. <b>A empresa</b> = cartão, conta ou boleto da empresa. Se marcar errado, o seu acerto sai errado.</div>
+      <div class="aviso nao"><b class="t">Forma de pagamento é obrigatória</b>Em todo gasto, diga como foi pago: PIX, dinheiro, cartão, boleto, cheque, transferência ou tag de pedágio. Sem isso o aplicativo não salva.</div>
       <div class="aviso pronto"><b class="t">Não precisa de aprovação</b>Lançou, já está valendo. Não precisa ligar nem esperar.</div>
     </div><div data-cena="abastecer" data-titulo="Abastecer em posto"></div></div>
   </section>
@@ -167,7 +168,9 @@
       <tr><td><b class="k">Limpeza</b></td><td>Lavagem e limpeza.</td></tr>
       <tr><td><b class="k">Outro gasto</b></td><td>O que não está acima. Escreva o que foi.</td></tr></table>
       <div class="aviso espera"><b class="t">"De qual viagem é este gasto?"</b>Aparece quando você está sem viagem iniciada ou o dia não é da viagem atual. Escolha a viagem certa. Com "Nenhuma viagem", o gasto <b>não entra em nenhum acerto</b>: para receber de volta, avise o escritório.</div>
+      <p>Em todos, escolha também a <b>forma de pagamento</b>.</p>
       <p>Foi troca de óleo? Marque <b>qual óleo</b> foi trocado.</p>
+      <p>Pegou nota fiscal? Entregue ou mande ao escritório: é o administrador que anexa a nota no gasto.</p>
     </div><div data-cena="mecanica" data-titulo="Lançar conserto"></div></div>
   </section>
   <section class="bloco" id="m-mecanico">
@@ -278,8 +281,9 @@
       <h2>Gastos da obra</h2>
       <p>Na aba <b class="k">Obra</b>, em "Lançar gasto": <b class="k">Diesel na obra</b> (ou <b class="k">Diesel</b>), <b class="k">Abastecer no depósito</b>, <b class="k">Mecânica</b>, <b class="k">Pneus e esteira</b>, <b class="k">Alimentação</b>, <b class="k">Limpeza</b>, <b class="k">ARLA 32</b>, <b class="k">Estacionamento</b>, <b class="k">Descarga</b>, <b class="k">Triagem</b> e <b class="k">Outro gasto</b>.</p>
       <h3>Diesel de posto, de comboio ou do cliente</h3>
-      <ol class="passos"><li>Toque em <b class="k">Diesel na obra</b>.</li><li>Escreva os litros (obrigatório).</li><li>Se o diesel é <b>do cliente</b>, deixe o valor <b>vazio</b>.</li><li>Confira "Quem pagou". No diesel já vem <b>A empresa</b>; se foi você, mude para <b class="k">Eu paguei</b>.</li><li>Toque em <b class="k">Lançar gasto</b>.</li></ol>
+      <ol class="passos"><li>Toque em <b class="k">Diesel na obra</b>.</li><li>Escreva os litros (obrigatório).</li><li>Se o diesel é <b>do cliente</b>, deixe o valor <b>vazio</b>.</li><li>Confira "Quem pagou". No diesel já vem <b>A empresa</b>; se foi você, mude para <b class="k">Eu paguei</b>.</li><li>Escreveu o valor? Diga a <b>forma de pagamento</b>. Sem valor, ela não aparece.</li><li>Toque em <b class="k">Lançar gasto</b>.</li></ol>
       <div class="aviso nao"><b class="t"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 16H3zM12 10v4M12 17.200v.300"/></svg>Diesel do tanque da empresa é outro botão</b>Use <b class="k">Abastecer no depósito</b>, nunca "Diesel na obra". Assim a conta da bomba fecha.</div>
+      <p>Nos outros gastos, a <b>forma de pagamento</b> é obrigatória.</p>
       <p>Errou? Na aba <b class="k">Registros</b>, toque no gasto. Dá para apagar em até 24 horas. Depois, fale com o escritório.</p>
     </div><div data-cena="gasto_obra" data-titulo="Diesel na obra"></div></div>
   </section>
@@ -293,7 +297,7 @@
   <section class="bloco" id="o-oleo">
     <div class="duo"><div>
       <h2>Troca de óleo e conserto</h2>
-      <ol class="passos"><li>Toque em <b class="k">Mecânica</b>.</li><li>Se foi troca de óleo, ligue <b class="k">Foi troca de óleo</b>.</li><li>Marque qual óleo: motor, caixa ou diferencial.</li><li>Escreva o valor e o <b>horímetro</b> (obrigatório na troca de óleo).</li><li>Toque em <b class="k">Lançar gasto</b>.</li></ol>
+      <ol class="passos"><li>Toque em <b class="k">Mecânica</b>.</li><li>Se foi troca de óleo, ligue <b class="k">Foi troca de óleo</b>.</li><li>Marque qual óleo: motor, caixa ou diferencial.</li><li>Escreva o valor, a <b>forma de pagamento</b> e o <b>horímetro</b> (obrigatório na troca de óleo).</li><li>Toque em <b class="k">Lançar gasto</b>.</li></ol>
       <p>Assim o escritório sabe quando vence a próxima troca.</p>
     </div><div data-cena="oleo_obra" data-titulo="Troca de óleo"></div></div>
   </section>
@@ -370,6 +374,17 @@
       <p data-c="0">O administrador abre o depósito, olha a foto e corrige o número, ou descobre quem abasteceu sem lançar.</p>
     </div>
   </section>
+  <section class="bloco" id="j-gasto">
+    <h2>Um gasto, do lançamento ao pagamento</h2>
+    <div class="raias" data-quem="Escritório,Motorista ou operador">
+      <p data-c="1">Lança o gasto na hora, com o valor, quem pagou e a <b>forma de pagamento</b>.</p>
+      <p data-c="1" class="f">Pronto. Se pegou nota fiscal, manda ao escritório.</p>
+      <p data-c="0">O administrador <b>anexa a nota fiscal</b> no gasto: foto, PDF ou XML.</p>
+      <p data-c="0" class="w">⏳ Se ficou para pagar depois, a conta espera em <b>A pagar</b>.</p>
+      <p data-c="0">No dia, o aplicativo avisa às <b>7h30</b> tudo o que é para pagar.</p>
+      <p data-c="0" class="f">✅ O administrador paga e toca em <b>Marcar como paga</b>.</p>
+    </div>
+  </section>
   <section class="bloco" id="j-proposta">
     <h2>Da proposta à viagem</h2>
     <div class="raias" data-quem="Atendimento,Cliente,Motorista">
@@ -386,6 +401,7 @@
       <tr><td>Lançar um gasto</td><td>Você. Sem aprovação.</td></tr>
       <tr><td>Corrigir um gasto com menos de 24 horas (viagem: antes do acerto)</td><td>Você.</td></tr>
       <tr><td>Corrigir um gasto antigo ou um abastecimento do depósito</td><td>Administrador.</td></tr>
+      <tr><td>Anexar nota fiscal, lançar seguro, IPVA ou conta a pagar</td><td>Só o administrador.</td></tr>
       <tr><td>Corrigir horas de máquina</td><td>Administrador ou atendimento.</td></tr>
       <tr><td>Criar viagem ou obra</td><td>Atendimento ou administrador.</td></tr>
       <tr><td>Trocar ou cancelar viagem que o motorista já começou</td><td>Atendimento ou administrador. Se aparecer "O motorista já iniciou esta viagem", feche, abra a viagem de novo e confira.</td></tr>
@@ -474,7 +490,7 @@
 <div class="pagina" id="admin">
   <h1><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M12 2C12.93 2 13.4 2 13.77 2.15C14.26 2.36 14.65 2.74 14.85 3.23C14.94 3.46 14.98 3.72 14.99 4.1C15.01 4.66 15.3 5.17 15.78 5.45C16.26 5.73 16.86 5.72 17.35 5.46C17.68 5.28 17.93 5.18 18.17 5.15C18.69 5.08 19.23 5.22 19.65 5.55C19.96 5.79 20.19 6.19 20.66 7C21.13 7.81 21.36 8.21 21.41 8.6C21.48 9.13 21.34 9.66 21.02 10.08C20.87 10.28 20.66 10.44 20.34 10.64C19.87 10.94 19.56 11.44 19.56 12C19.56 12.56 19.87 13.06 20.34 13.36C20.66 13.56 20.87 13.72 21.02 13.92C21.34 14.34 21.48 14.87 21.41 15.39C21.36 15.79 21.13 16.19 20.66 17C20.19 17.81 19.96 18.21 19.65 18.45C19.23 18.78 18.69 18.92 18.17 18.85C17.93 18.82 17.68 18.72 17.35 18.54C16.85 18.28 16.26 18.27 15.78 18.55C15.3 18.83 15.01 19.34 14.99 19.9C14.98 20.28 14.94 20.54 14.85 20.77C14.65 21.26 14.26 21.64 13.77 21.85C13.4 22 12.93 22 12 22C11.07 22 10.6 22 10.24 21.85C9.75 21.64 9.36 21.26 9.15 20.77C9.06 20.54 9.02 20.28 9.01 19.9C8.99 19.34 8.7 18.83 8.22 18.55C7.74 18.27 7.15 18.28 6.65 18.54C6.32 18.72 6.07 18.82 5.83 18.85C5.31 18.92 4.78 18.78 4.35 18.45C4.04 18.21 3.81 17.81 3.34 17C2.87 16.19 2.64 15.79 2.59 15.39C2.52 14.87 2.66 14.34 2.99 13.92C3.13 13.72 3.34 13.56 3.66 13.36C4.13 13.06 4.44 12.56 4.44 12C4.44 11.44 4.13 10.94 3.66 10.64C3.34 10.44 3.13 10.28 2.99 10.08C2.66 9.66 2.52 9.13 2.59 8.6C2.64 8.21 2.87 7.81 3.34 7C3.81 6.19 4.04 5.79 4.35 5.55C4.78 5.22 5.31 5.08 5.83 5.15C6.07 5.18 6.32 5.28 6.65 5.46C7.15 5.72 7.74 5.73 8.22 5.45C8.7 5.17 8.99 4.66 9.01 4.1C9.02 3.72 9.06 3.46 9.15 3.23C9.36 2.74 9.75 2.36 10.24 2.15C10.6 2 11.07 2 12 2Z"/></svg>Administrador</h1>
   <p class="lead">Você vê tudo, confere o dinheiro e é quem <b>fecha, paga e corrige</b>.</p>
-  <div class="aviso nao"><b class="t">A equipe fica esperando por você</b>Fechar o acerto, marcar como pago, responder quem não concordou e corrigir gastos antigos: só o administrador faz.</div>
+  <div class="aviso nao"><b class="t">A equipe fica esperando por você</b>Fechar o acerto, marcar como pago, responder quem não concordou, anexar notas fiscais, pagar as contas e corrigir gastos antigos: só o administrador faz.</div>
   <p>No celular há as abas <b class="k">Painel</b>, <b class="k">Serviços</b>, <b class="k">Dinheiro</b>, <b class="k">Simular</b> e <b class="k">Mais</b>. Em "Mais" ficam a frota, as pessoas, os <b class="k">Ajustes</b> e a <b class="k">Auditoria</b>.</p>
   <section class="bloco" id="d-pc">
     <h2>Todas as telas no computador</h2>
@@ -485,7 +501,8 @@
       <figure><img loading="lazy" src="img/pc-admin-fretes.jpg" alt="Tela Fretes no computador"><figcaption><b>Fretes</b>: compensou, no limite ou prejuízo.</figcaption></figure>
       <figure><img loading="lazy" src="img/pc-admin-obras.jpg" alt="Tela Obras no computador"><figcaption><b>Obras</b>: horas, medições e resultado.</figcaption></figure>
       <figure><img loading="lazy" src="img/pc-admin-areceber.jpg" alt="Tela A receber no computador"><figcaption><b>A receber</b>: o que os clientes devem.</figcaption></figure>
-      <figure><img loading="lazy" src="img/pc-admin-apagar.jpg" alt="Tela A pagar no computador"><figcaption><b>A pagar</b>: contas e gastos para conferir.</figcaption></figure>
+      <figure><img loading="lazy" src="img/pc-admin-apagar.jpg" alt="Tela A pagar no computador"><figcaption><b>A pagar</b>: o que pagar hoje, por data e por forma.</figcaption></figure>
+      <figure><img loading="lazy" src="img/pc-admin-gastos.jpg" alt="Tela Gastos no computador"><figcaption><b>Gastos</b>: todos os gastos, para corrigir e anexar notas.</figcaption></figure>
       <figure><img loading="lazy" src="img/pc-admin-acertos.jpg" alt="Tela Acertos no computador"><figcaption><b>Acertos</b>: acertos dos motoristas.</figcaption></figure>
       <figure><img loading="lazy" src="img/pc-admin-previsao.jpg" alt="Tela Previsão no computador"><figcaption><b>Previsão</b>: entradas e saídas em 30 dias.</figcaption></figure>
       <figure><img loading="lazy" src="img/pc-admin-clientes.jpg" alt="Tela Clientes no computador"><figcaption><b>Clientes</b></figcaption></figure>
@@ -504,6 +521,7 @@
     <div class="duo"><div>
       <h2>No celular: o botão Mais</h2>
       <table><tr><th>Grupo</th><th>Telas</th></tr>
+      <tr><td>Dinheiro</td><td>Gastos (lançar, corrigir e anexar notas).</td></tr>
       <tr><td>Frota</td><td>Caminhões, Máquinas, Depósitos, Troca de óleo, Oficinas, Postos.</td></tr>
       <tr><td>Pessoas</td><td>Equipe, Clientes.</td></tr>
       <tr><td>App</td><td>Ajustes, Auditoria.</td></tr></table>
@@ -549,7 +567,7 @@
     <div class="duo"><div>
       <h2>Dinheiro</h2>
       <p><b>A receber:</b> toque na conta e use <b class="k">Registrar recebimento</b> (aceita pagamento em partes) ou mande lembrete por WhatsApp.</p>
-      <p><b>A pagar:</b> <b class="k">Nova conta</b> (com parcelas) e <b class="k">Marcar como paga</b>. Em "Gastos para conferir", veja os lançamentos fora do normal e toque em <b class="k">Está certo</b> ou corrija.</p>
+      <p><b>A pagar:</b> <a href="#d-pagar">o que vence hoje e nos próximos dias</a>, por forma de pagamento, com <a href="#d-conta">Lançar gasto</a> e <b class="k">Marcar como paga</b>. Em "Gastos para conferir", veja os lançamentos fora do normal e toque em <b class="k">Está certo</b> ou corrija.</p>
       <p><b>Acertos:</b> para fechar, esperando e concluídos. <b>Previsão:</b> informe o saldo em conta para ver os próximos 30 dias.</p>
     </div><div data-cena="dinheiro" data-titulo="Dinheiro no celular"></div></div>
   </section>
@@ -610,11 +628,42 @@
 <ol class="passos"><li><b class="k">Dinheiro</b> → <b class="k">Receber</b> (no computador, "A receber").</li><li>Toque na conta do cliente.</li><li>Escreva quanto entrou (pode ser uma parte) e a data.</li><li>Toque em <b class="k">Registrar recebimento</b>.</li></ol><p><b class="k">Cobrar pelo WhatsApp</b> abre a mensagem de lembrete. Errou? Use <b class="k">Desfazer</b>.</p>
     </div><div data-cena="receber" data-titulo="Receber"></div></div>
   </section>
+  <section class="bloco" id="d-pagar">
+    <div class="duo"><div>
+      <h2>Pagar as contas do dia</h2>
+      <p>Toda manhã chega o alerta <b>Pagar hoje</b>, com o total e quanto é em cada forma. Se não há nada a pagar, ele não vem.</p>
+      <ol class="passos"><li>Toque em <b class="k">Ver o que pagar</b>. Ou abra <b class="k">Dinheiro</b> → <b class="k">Pagar</b> (no computador, "A pagar") e toque em <b class="k">Hoje</b>.</li><li>Toque numa forma (Boleto, Cheque, PIX...) para ver só ela.</li><li>Baixe em <b class="k">PDF</b> ou <b class="k">Planilha</b>, se quiser.</li><li>Abra a conta, toque em <b class="k">Copiar</b> e pague no banco.</li><li>Toque em <b class="k">Marcar como paga</b>.</li></ol>
+      <div class="aviso info"><b class="t">Fim de semana e feriado</b>Em "Hoje" entra também o que vence nos dias sem banco que vêm logo depois. Na sexta-feira, por exemplo, já aparecem as contas de sábado e de domingo. O que ficou atrasado continua na lista até ser pago.</div>
+      <p>Para outro período, use <b class="k">7 dias</b>, <b class="k">30 dias</b>, <b class="k">Tudo</b> ou <b class="k">Datas</b>.</p>
+      <div class="aviso espera"><b class="t">O aplicativo não paga sozinho</b>Ele avisa e organiza. O pagamento você faz no banco.</div>
+    </div><div data-cena="pagar_hoje" data-titulo="Pagar as contas do dia"></div></div>
+  </section>
+  <section class="bloco" id="d-alerta">
+    <div class="duo"><div>
+      <h2>Hora do alerta e feriados da cidade</h2>
+      <ol class="passos"><li>Abra <b class="k">Ajustes</b> → "Alerta do que pagar".</li><li>A hora já vem em <b>7h30</b>. Para mudar, escreva outra e toque em <b class="k">Salvar</b>. Vale para todos os administradores.</li><li>Em "Feriados da cidade", escreva a data e o nome. Se cai sempre no mesmo dia, deixe ligado "Todo ano, na mesma data".</li><li>Toque em <b class="k">Incluir feriado</b>.</li></ol>
+      <div class="aviso nao"><b class="t">Cadastre os feriados municipais</b>Os nacionais já estão no aplicativo. Os da sua cidade só contam depois que você incluir.</div>
+      <p>Para o celular tocar, ligue os avisos no <b>sino</b>, em <b class="k">Ligar</b>.</p>
+    </div><div data-cena="alerta" data-titulo="Hora do alerta e feriados"></div></div>
+  </section>
   <section class="bloco" id="d-conta">
     <div class="duo"><div>
-      <h2>Lançar uma conta e marcar como paga</h2>
-<ol class="passos"><li><b class="k">Dinheiro</b> → <b class="k">Pagar</b> → <b class="k">Nova conta</b>.</li><li>Para quem, caminhão, tipo, valor total, número de parcelas e primeiro vencimento.</li><li>Toque em <b class="k">Salvar</b>.</li><li>Quando pagar, abra a conta e toque em <b class="k">Marcar como paga</b>.</li></ol>
-    </div><div data-cena="conta" data-titulo="Nova conta"></div></div>
+      <h2>Lançar um gasto pelo escritório</h2>
+      <p>Você também lança gastos: seguro, IPVA, multa, pneus, conserto, qualquer um. Sempre ligado a um caminhão ou máquina.</p>
+      <ol class="passos"><li><b class="k">Dinheiro</b> → <b class="k">Pagar</b> → <b class="k">Lançar gasto</b> (ou <b class="k">Mais</b> → <b class="k">Gastos</b>).</li><li>Tem a nota? Anexe primeiro. Com o <b>XML</b>, o valor e o nome se preenchem sozinhos.</li><li>Escolha o caminhão ou a máquina e o tipo.</li><li>Escreva para quem ou o quê e o valor.</li><li>Escolha <b class="k">Já foi pago</b> ou <b class="k">A pagar</b>. Se é a pagar, diga as parcelas e o primeiro vencimento.</li><li>Escolha a <b>forma de pagamento</b>.</li><li>Toque em <b class="k">Lançar gasto</b>.</li></ol>
+      <p>Guarde junto o número do boleto, a chave PIX ou o número do cheque: no dia é só copiar. Com parcelas, abra cada uma e toque em <b class="k">Corrigir este gasto</b>.</p>
+      <div class="aviso info">Seguro e IPVA aparecem nas contas a pagar, mas não mudam o custo de cada viagem: ali já vale o valor anual do cadastro do caminhão.</div>
+    </div><div data-cena="conta" data-titulo="Lançar um gasto"></div></div>
+  </section>
+  <section class="bloco" id="d-nota">
+    <div class="duo"><div>
+      <h2>Anexar a nota fiscal e corrigir um gasto</h2>
+      <ol class="passos"><li>Abra <b class="k">Mais</b> → <b class="k">Gastos</b> (no computador, "Gastos" no menu).</li><li>Para achar os que faltam, escolha <b>Sem nota</b> no filtro.</li><li>Toque no gasto e em <b class="k">Anexar nota fiscal</b>.</li><li>Escolha a <b>foto</b>, o <b>PDF</b> ou o <b>XML</b>. Pode anexar mais de um.</li></ol>
+      <p>Toque no nome do arquivo para abrir ou baixar. A nota fica guardada mesmo depois do acerto pago.</p>
+      <h3>Corrigir</h3>
+      <p>Na mesma janela mude o tipo, o veículo, o valor, a data ou a forma e toque em <b class="k">Salvar correção</b>. Se o gasto está num acerto já fechado, reabra o acerto antes.</p>
+      <div class="aviso info">Só administradores veem as notas fiscais.</div>
+    </div><div data-cena="nota" data-titulo="Anexar nota fiscal"></div></div>
   </section>
   <section class="bloco" id="d-dia">
     <div class="duo"><div>
@@ -635,7 +684,7 @@
       <h3>Criar (uma vez)</h3>
       <ol class="passos"><li><b class="k">Novo depósito</b>: nome, capacidade, tipo (S10 ou S500) e o mínimo para avisar.</li><li>Meça o tanque e leia o número da bomba <b>no mesmo momento</b>.</li></ol>
       <h3>No dia a dia</h3>
-      <ol class="passos"><li>Chegou o caminhão de diesel: <b class="k">Chegou diesel</b> → litros, fornecedor, nota, valor e vencimento → <b class="k">Registrar entrada</b>.</li><li>Mediu e deu diferença: <b class="k">Acertar saldo</b>, com o motivo.</li></ol>
+      <ol class="passos"><li>Chegou o caminhão de diesel: <b class="k">Chegou diesel</b> → litros, fornecedor, nota, valor, vencimento e forma de pagamento → <b class="k">Registrar entrada</b>.</li><li>Mediu e deu diferença: <b class="k">Acertar saldo</b>, com o motivo.</li></ol>
       <p>A compra a prazo aparece em <b>A pagar</b>. Se o atendimento registrar a chegada, falta você informar o valor.</p>
     </div><div data-cena="depositos" data-titulo="Depósitos"></div></div>
   </section>
@@ -667,6 +716,7 @@
       <tr><td>Painel inicial</td><td>O que aparece no Painel.</td></tr>
       <tr><td>Ícones</td><td>Aparência dos botões.</td></tr>
       <tr><td>Regras do cálculo</td><td>Margem desejada, dias de operação e preço do diesel.</td></tr>
+      <tr><td>Alerta do que pagar</td><td>A hora do alerta e os <a href="#d-alerta">feriados da cidade</a>.</td></tr>
       <tr><td>Empresa nos documentos</td><td>Nome, CNPJ, telefone e endereço nos PDFs.</td></tr>
       <tr><td>Atendimento</td><td>Quem atende: incluir, remover, devolver o acesso ou <b class="k">Tornar administrador</b> (dá para desfazer).</td></tr>
       <tr><td>Administradores</td><td>Quem manda em tudo.</td></tr></table>
@@ -702,6 +752,12 @@
     <div class="aviso nao"><b class="t"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 2.22q-.97-.198-2-.2c-5.52 0-10 4.47-10 9.99S6.48 22 12 22s10-4.47 10-9.99q-.002-1.03-.2-2M12 9.01c-1.1 0-2 .671-2 1.5c0 .827.89 1.5 2 1.5s2 .67 2 1.5s-.895 1.5-2 1.5m0-5.99c.87 0 1.61.417 1.89 1m-1.89-1v-.999m0 6.99c-.87 0-1.61-.417-1.89-1m1.89 1v.999M22 2L17.82 6.17m-.824-3.65l.118 3.09c0 .728.43 1.18 1.23 1.24l3.12.147"/></svg>Marcar certo quem pagou</b></div>
     <div class="aviso nao"><b class="t"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12l5 5L20 6"/></svg>Responder o acerto</b>Confirme ou diga o que está errado.</div>
   </section>
+  <section class="bloco" id="n-admin">
+    <h2>Administrador</h2>
+    <div class="aviso nao"><b class="t">Marcar como paga</b>Pagou no banco? Marque no aplicativo. Se não marcar, a conta volta no alerta de amanhã.</div>
+    <div class="aviso nao"><b class="t">Cadastrar os feriados da cidade</b>Sem eles, o alerta não adianta o que vence nesses dias.</div>
+    <div class="aviso nao"><b class="t">Anexar as notas fiscais</b>Em "Gastos", o filtro "Sem nota" mostra o que falta.</div>
+  </section>
   <section class="bloco" id="n-todos">
     <h2>Todos</h2>
     <p>O aplicativo lembra você: "Gastou algo hoje? Lance agora" (viagem sem gasto no dia) e "Encerre o dia da máquina". <b>O aviso não registra nada sozinho:</b> você ainda precisa lançar ou encerrar.</p>
@@ -717,7 +773,10 @@
     <h2>Perguntas e respostas</h2>
     <details><summary>Preciso avisar alguém depois de lançar um gasto?</summary><div>Não. Lançou, o escritório já vê (com internet).</div></details>
     <details><summary>Lancei o mesmo gasto duas vezes.</summary><div>Apague um deles em até 24 horas. Depois disso, ligue para o escritório.</div></details>
-    <details><summary>Paguei a prazo pela empresa.</summary><div>Marque <b>A empresa</b> e preencha o vencimento (não vale para pedágio).</div></details>
+    <details><summary>Paguei a prazo pela empresa.</summary><div>Marque <b>A empresa</b>, escolha a forma de pagamento (boleto, por exemplo) e preencha o vencimento (não vale para pedágio).</div></details>
+    <details><summary>Recebi a nota fiscal. O que faço?</summary><div>Motorista ou operador: mande ao escritório. Administrador: abra o gasto e toque em <b class="k">Anexar nota fiscal</b>.</div></details>
+    <details><summary>O alerta do que pagar não chegou.</summary><div>Ele só vem quando há algo a pagar, e só para administradores. Veja se os avisos estão ligados no sino e qual é a hora em Ajustes. O recado também fica guardado no sino.</div></details>
+    <details><summary>Um gasto antigo está sem forma de pagamento.</summary><div>Administrador: em <b>Gastos</b>, filtre por <b>Falta a forma</b>, abra e escolha.</div></details>
     <details><summary>Esqueci de iniciar a viagem na saída.</summary><div>Inicie assim que puder e avise o escritório sobre o km da saída.</div></details>
     <details><summary>Apareceu "Não enviados".</summary><div>O servidor recusou o registro. Nada foi apagado. Leia o motivo, toque em <b class="k">Tentar de novo</b> e, se não for, ligue para o escritório.</div></details>
     <details><summary>Os botões mudaram de desenho.</summary><div>No menu das suas letras ou foto, <b class="k">Ícones</b> escolhe o desenho (no administrador, em Ajustes). O nome do botão não muda.</div></details>
@@ -733,6 +792,8 @@
       <tr><td>Adiantamento</td><td>Dinheiro que a empresa deu antes da viagem.</td></tr>
       <tr><td>Comissão</td><td>Parte do frete que vai para o motorista.</td></tr>
       <tr><td>Frete</td><td>O que o cliente paga pelo transporte.</td></tr>
+      <tr><td>Forma de pagamento</td><td>Como o dinheiro sai: PIX, boleto, cheque, dinheiro, cartão...</td></tr>
+      <tr><td>XML</td><td>O arquivo digital da nota fiscal, que o fornecedor manda por e-mail.</td></tr>
       <tr><td>Horímetro</td><td>Relógio das horas da máquina.</td></tr>
       <tr><td>Medição</td><td>A conta das horas para cobrar o cliente.</td></tr>
       <tr><td>Lançar</td><td>Registrar no aplicativo.</td></tr>
