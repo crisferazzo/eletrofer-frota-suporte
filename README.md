@@ -7,3 +7,7 @@ Página de suporte e primeiros passos do aplicativo Eletrofer Frota, feita para 
 - `app.js` e `estilo.css`: animações e aparência.
 
 Para mudar um texto, edite o `index.html`.
+
+- `fontes/` e `logo-clara.svg`: fontes (Figtree e Manrope, com as licenças) e marca, iguais às do aplicativo.
+
+Conteúdo conferido com a versão 378d769 do aplicativo (29/12/2026).
