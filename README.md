@@ -10,4 +10,4 @@ Para mudar um texto, edite o `index.html`.
 
 - `fontes/` e `logo-clara.svg`: fontes (Figtree e Manrope, com as licenças) e marca, iguais às do aplicativo.
 
-Conteúdo conferido com a versão 378d769 do aplicativo (29/12/2026).
+Conteúdo conferido com a versão com multas do aplicativo (30/12/2026).

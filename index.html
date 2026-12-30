@@ -43,7 +43,7 @@
     <li><b>▶ Tocar</b> passa os passos sozinho. <b>◀ Voltar</b> e <b>Avançar ▶</b> passam um de cada vez.</li>
     <li><b>🔊 Ouvir</b> lê o passo em voz alta.</li>
   </ul>
-  <p>Este material segue a versão do aplicativo que estava no ar em <b>29/12/2026</b>, já com forma de pagamento, nota fiscal e alerta do que pagar. O aplicativo se atualiza sozinho: se um botão estiver um pouco diferente, procure o nome parecido.</p>
+  <p>Este material segue a versão do aplicativo que estava no ar em <b>30/12/2026</b>, já com forma de pagamento, nota fiscal, alerta do que pagar e multas. O aplicativo se atualiza sozinho: se um botão estiver um pouco diferente, procure o nome parecido.</p>
   <p>As fotos são do aplicativo no modo de demonstração: nomes, placas e valores são <b>inventados</b>.</p>
 </div>
 
@@ -401,7 +401,7 @@
       <tr><td>Lançar um gasto</td><td>Você. Sem aprovação.</td></tr>
       <tr><td>Corrigir um gasto com menos de 24 horas (viagem: antes do acerto)</td><td>Você.</td></tr>
       <tr><td>Corrigir um gasto antigo ou um abastecimento do depósito</td><td>Administrador.</td></tr>
-      <tr><td>Anexar nota fiscal, lançar seguro, IPVA ou conta a pagar</td><td>Só o administrador.</td></tr>
+      <tr><td>Registrar multa, anexar nota fiscal, lançar seguro, IPVA ou conta a pagar</td><td>Só o administrador.</td></tr>
       <tr><td>Corrigir horas de máquina</td><td>Administrador ou atendimento.</td></tr>
       <tr><td>Criar viagem ou obra</td><td>Atendimento ou administrador.</td></tr>
       <tr><td>Trocar ou cancelar viagem que o motorista já começou</td><td>Atendimento ou administrador. Se aparecer "O motorista já iniciou esta viagem", feche, abra a viagem de novo e confira.</td></tr>
@@ -503,6 +503,7 @@
       <figure><img loading="lazy" src="img/pc-admin-areceber.jpg" alt="Tela A receber no computador"><figcaption><b>A receber</b>: o que os clientes devem.</figcaption></figure>
       <figure><img loading="lazy" src="img/pc-admin-apagar.jpg" alt="Tela A pagar no computador"><figcaption><b>A pagar</b>: o que pagar hoje, por data e por forma.</figcaption></figure>
       <figure><img loading="lazy" src="img/pc-admin-gastos.jpg" alt="Tela Gastos no computador"><figcaption><b>Gastos</b>: todos os gastos, para corrigir e anexar notas.</figcaption></figure>
+      <figure><img loading="lazy" src="img/pc-admin-multas.jpg" alt="Tela Multas no computador"><figcaption><b>Multas</b>: prazos, quem dirigia e quanto pesam no lucro.</figcaption></figure>
       <figure><img loading="lazy" src="img/pc-admin-acertos.jpg" alt="Tela Acertos no computador"><figcaption><b>Acertos</b>: acertos dos motoristas.</figcaption></figure>
       <figure><img loading="lazy" src="img/pc-admin-previsao.jpg" alt="Tela Previsão no computador"><figcaption><b>Previsão</b>: entradas e saídas em 30 dias.</figcaption></figure>
       <figure><img loading="lazy" src="img/pc-admin-clientes.jpg" alt="Tela Clientes no computador"><figcaption><b>Clientes</b></figcaption></figure>
@@ -521,7 +522,7 @@
     <div class="duo"><div>
       <h2>No celular: o botão Mais</h2>
       <table><tr><th>Grupo</th><th>Telas</th></tr>
-      <tr><td>Dinheiro</td><td>Gastos (lançar, corrigir e anexar notas).</td></tr>
+      <tr><td>Dinheiro</td><td>Gastos (lançar, corrigir e anexar notas) e <a href="#d-multa">Multas</a>.</td></tr>
       <tr><td>Frota</td><td>Caminhões, Máquinas, Depósitos, Troca de óleo, Oficinas, Postos.</td></tr>
       <tr><td>Pessoas</td><td>Equipe, Clientes.</td></tr>
       <tr><td>App</td><td>Ajustes, Auditoria.</td></tr></table>
@@ -649,7 +650,7 @@
   <section class="bloco" id="d-conta">
     <div class="duo"><div>
       <h2>Lançar um gasto pelo escritório</h2>
-      <p>Você também lança gastos: seguro, IPVA, multa, pneus, conserto, qualquer um. Sempre ligado a um caminhão ou máquina.</p>
+      <p>Você também lança gastos: seguro, IPVA, pneus, conserto, qualquer um. Sempre ligado a um caminhão ou máquina.</p>
       <ol class="passos"><li><b class="k">Dinheiro</b> → <b class="k">Pagar</b> → <b class="k">Lançar gasto</b> (ou <b class="k">Mais</b> → <b class="k">Gastos</b>).</li><li>Tem a nota? Anexe primeiro. Com o <b>XML</b>, o valor e o nome se preenchem sozinhos.</li><li>Escolha o caminhão ou a máquina e o tipo.</li><li>Escreva para quem ou o quê e o valor.</li><li>Escolha <b class="k">Já foi pago</b> ou <b class="k">A pagar</b>. Se é a pagar, diga as parcelas e o primeiro vencimento.</li><li>Escolha a <b>forma de pagamento</b>.</li><li>Toque em <b class="k">Lançar gasto</b>.</li></ol>
       <p>Guarde junto o número do boleto, a chave PIX ou o número do cheque: no dia é só copiar. Com parcelas, abra cada uma e toque em <b class="k">Corrigir este gasto</b>.</p>
       <div class="aviso info">Seguro e IPVA aparecem nas contas a pagar, mas não mudam o custo de cada viagem: ali já vale o valor anual do cadastro do caminhão.</div>
@@ -664,6 +665,33 @@
       <p>Na mesma janela mude o tipo, o veículo, o valor, a data ou a forma e toque em <b class="k">Salvar correção</b>. Se o gasto está num acerto já fechado, reabra o acerto antes.</p>
       <div class="aviso info">Só administradores veem as notas fiscais.</div>
     </div><div data-cena="nota" data-titulo="Anexar nota fiscal"></div></div>
+  </section>
+  <section class="bloco" id="d-multa">
+    <div class="duo"><div>
+      <h2>Registrar uma multa</h2>
+      <p>Antes do boleto chega a <b>notificação de autuação</b>. Registre nesse momento: é quando ainda dá para agir.</p>
+      <ol class="passos"><li><b class="k">Mais</b> → <b class="k">Multas</b> → <b class="k">Registrar multa</b> (no computador, "Multas" no menu).</li><li>Anexe a foto ou o PDF da notificação.</li><li>Escolha o caminhão e o dia da infração. O aplicativo sugere <b>quem dirigia</b>, pela viagem desse dia.</li><li>Escreva a infração e o valor sem desconto.</li><li>Escreva quando a notificação foi expedida e confira os dois prazos com o papel.</li><li>Toque em <b class="k">Registrar multa</b>.</li></ol>
+      <div class="aviso info"><b class="t">Vale a data do papel</b>O aplicativo sugere 30 dias depois da expedição. Se a notificação mostra outra data, use a dela.</div>
+    </div><div data-cena="multa" data-titulo="Registrar uma multa"></div></div>
+  </section>
+  <section class="bloco" id="d-multa-prazo">
+    <div class="duo"><div>
+      <h2>Cuidar dos prazos da multa</h2>
+      <p>O aplicativo avisa 10 e 3 dias antes, no último dia e logo depois que o prazo acaba.</p>
+      <ol class="passos"><li>Toque no aviso, ou abra a multa em <b class="k">Multas</b>.</li><li>Indique o motorista no site do órgão ou pelo formulário da notificação.</li><li>Volte e toque em <b class="k">Já indiquei</b>.</li><li>Enviou a defesa? Toque em <b class="k">Já enviei</b>. Se não vai se defender, toque em <b class="k">Não vou me defender</b>.</li></ol>
+      <div class="aviso nao"><b class="t">Não deixe de indicar o motorista</b>Se o caminhão está no CNPJ da empresa e ninguém é indicado, vem outra multa, com o dobro do valor, além da primeira.</div>
+      <div class="aviso espera"><b class="t">O aplicativo não indica sozinho</b>Ele avisa e guarda o que você fez. A indicação e a defesa são feitas no órgão.</div>
+      <p>O órgão cancelou? Toque em <b class="k">O órgão cancelou</b>: a multa sai dos totais.</p>
+    </div><div data-cena="multa_prazo" data-titulo="Cuidar dos prazos"></div></div>
+  </section>
+  <section class="bloco" id="d-multa-cobranca">
+    <div class="duo"><div>
+      <h2>Chegou a cobrança da multa</h2>
+      <ol class="passos"><li>Abra a multa e toque em <b class="k">Chegou a cobrança</b>.</li><li>Escolha o desconto e confira o valor com o boleto.</li><li>Escreva o vencimento e a forma de pagamento.</li><li>Toque em <b class="k">Lançar em A pagar</b>.</li></ol>
+      <p>A conta entra em <a href="#d-pagar">A pagar</a> e no alerta do dia. Se a multa é de uma viagem, entra no custo dela.</p>
+      <div class="aviso info"><b class="t">Quando vale cada desconto</b><b>40%</b>: para quem aderiu ao SNE antes da notificação e não vai se defender nem recorrer. <b>20%</b>: para quem paga até o vencimento.</div>
+      <p>Embaixo da lista, veja o total <b>por caminhão</b>, com quanto pesou no lucro, e <b>por motorista</b>.</p>
+    </div><div data-cena="multa_cobranca" data-titulo="Chegou a cobrança"></div></div>
   </section>
   <section class="bloco" id="d-dia">
     <div class="duo"><div>
@@ -755,6 +783,7 @@
   <section class="bloco" id="n-admin">
     <h2>Administrador</h2>
     <div class="aviso nao"><b class="t">Marcar como paga</b>Pagou no banco? Marque no aplicativo. Se não marcar, a conta volta no alerta de amanhã.</div>
+    <div class="aviso nao"><b class="t">Registrar a multa assim que a notificação chega</b>Se esperar o boleto, o prazo de indicar o motorista já pode ter acabado.</div>
     <div class="aviso nao"><b class="t">Cadastrar os feriados da cidade</b>Sem eles, o alerta não adianta o que vence nesses dias.</div>
     <div class="aviso nao"><b class="t">Anexar as notas fiscais</b>Em "Gastos", o filtro "Sem nota" mostra o que falta.</div>
   </section>
@@ -775,6 +804,7 @@
     <details><summary>Lancei o mesmo gasto duas vezes.</summary><div>Apague um deles em até 24 horas. Depois disso, ligue para o escritório.</div></details>
     <details><summary>Paguei a prazo pela empresa.</summary><div>Marque <b>A empresa</b>, escolha a forma de pagamento (boleto, por exemplo) e preencha o vencimento (não vale para pedágio).</div></details>
     <details><summary>Recebi a nota fiscal. O que faço?</summary><div>Motorista ou operador: mande ao escritório. Administrador: abra o gasto e toque em <b class="k">Anexar nota fiscal</b>.</div></details>
+    <details><summary>Recebi uma multa na estrada, ou um papel no caminhão.</summary><div>Motorista: mande a foto ao escritório no mesmo dia. Administrador: <a href="#d-multa">registre em Multas</a>.</div></details>
     <details><summary>O alerta do que pagar não chegou.</summary><div>Ele só vem quando há algo a pagar, e só para administradores. Veja se os avisos estão ligados no sino e qual é a hora em Ajustes. O recado também fica guardado no sino.</div></details>
     <details><summary>Um gasto antigo está sem forma de pagamento.</summary><div>Administrador: em <b>Gastos</b>, filtre por <b>Falta a forma</b>, abra e escolha.</div></details>
     <details><summary>Esqueci de iniciar a viagem na saída.</summary><div>Inicie assim que puder e avise o escritório sobre o km da saída.</div></details>
@@ -793,6 +823,8 @@
       <tr><td>Comissão</td><td>Parte do frete que vai para o motorista.</td></tr>
       <tr><td>Frete</td><td>O que o cliente paga pelo transporte.</td></tr>
       <tr><td>Forma de pagamento</td><td>Como o dinheiro sai: PIX, boleto, cheque, dinheiro, cartão...</td></tr>
+      <tr><td>Notificação de autuação</td><td>O primeiro papel da multa. Mostra os prazos e ainda não é a cobrança.</td></tr>
+      <tr><td>SNE</td><td>Sistema de Notificação Eletrônica. Quem adere recebe as multas pela internet e pode pagar com 40% de desconto.</td></tr>
       <tr><td>XML</td><td>O arquivo digital da nota fiscal, que o fornecedor manda por e-mail.</td></tr>
       <tr><td>Horímetro</td><td>Relógio das horas da máquina.</td></tr>
       <tr><td>Medição</td><td>A conta das horas para cobrar o cliente.</td></tr>
